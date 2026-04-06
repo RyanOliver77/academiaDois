@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>FitFlow - Academia Ágil e Ética</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="dashboard">
+    <div class="header">
+        <div class="logo">
+            <h1>🏋️‍♂️ FitFlow</h1>
+            <p>Arquitetura ágil · Ética e dados · DevOps ready</p>
+        </div>
+        <div class="badge-ethical">
+            🔒 LGPD Compliant | 📊 Monitoramento Ético
+        </div>
+    </div>
+
+    <div class="grid-2cols">
+        <!-- COLUNA ESQUERDA: Cadastro / Alunos -->
+        <div class="card">
+            <h2>📝 Novo Aluno</h2>
+            <div class="form-group">
+                <label>Nome completo</label>
+                <input type="text" id="nomeAluno" placeholder="Ex: Ana Carolina Souza">
+            </div>
+            <div class="form-group">
+                <label>Idade (anos)</label>
+                <input type="number" id="idadeAluno" min="12" max="110">
+            </div>
+            <div class="form-group">
+                <label>Altura (m)</label>
+                <input type="number" step="0.01" id="alturaAluno" placeholder="1.75">
+            </div>
+            <div class="form-group">
+                <label>Peso inicial (kg)</label>
+                <input type="number" step="0.1" id="pesoAluno" placeholder="70.5">
+            </div>
+            <button class="primary" id="btnCadastrar">✅ Cadastrar Aluno</button>
+
+            <h2 style="margin-top: 1.5rem;">👥 Alunos Ativos</h2>
+            <div id="listaAlunosContainer" class="student-list">
+                <!-- lista dinâmica -->
+                <div style="color: #94a3b8; text-align: center;">Nenhum aluno cadastrado</div>
+            </div>
+        </div>
+
+        <!-- COLUNA DIREITA: Treinos e Evolução -->
+        <div class="card">
+            <h2>🏋️‍♀️ Ficha de Treino & Evolução</h2>
+            <div id="alunoSelecionadoInfo">
+                <p style="color: #475569;">Selecione um aluno ao lado para gerenciar treinos e evolução.</p>
+            </div>
+            <div id="treinoArea" style="display: none;">
+                <div class="form-group">
+                    <label>Exercício</label>
+                    <input type="text" id="exercicioNome" placeholder="Ex: Supino reto">
+                </div>
+                <div class="form-group">
+                    <label>Carga (kg)</label>
+                    <input type="number" step="1" id="cargaKg" placeholder="40">
+                </div>
+                <div class="form-group">
+                    <label>Repetições</label>
+                    <input type="number" id="repeticoes" placeholder="10">
+                </div>
+                <button id="btnAddTreino" class="primary">➕ Adicionar Exercício</button>
+                <div id="treinosLista" style="margin-top: 1rem;"></div>
+
+                <div class="evolucao">
+                    <h3>📈 Evolução de IMC e Carga</h3>
+                    <button id="btnRegistrarPeso" class="primary" style="background:#2c3e66;">⚖️ Registrar novo peso</button>
+                    <div id="evolucaoIMC" style="margin-top: 0.5rem; font-size: 0.85rem;"></div>
+                    <div id="cargaHistorico" style="margin-top: 0.5rem; font-size: 0.85rem;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Painel DevOps / Logs e Monitoramento (Simulação de CI/CD e aspectos éticos) -->
+    <div class="card">
+        <h2>📡 Pipeline DevOps · Auditoria Ética & Logs</h2>
+        <div class="log-panel" id="logPanel">
+            🟢 [SYS] FitFlow inicializado. Paradigma orientado a objetos + funcional.<br>
+            🟢 [AUDIT] Conformidade com LGPD: dados sensíveis tratados localmente.<br>
+            🟢 [CI/CD] Simulação de pipeline: build #001 ✅
+        </div>
+        <div class="devops-badge">
+            <button id="btnSimularDeploy">🚀 Simular Deploy (DevOps)</button>
+            <button id="btnLimparLogs">🗑️ Limpar Logs</button>
+        </div>
+        <div style="font-size:0.7rem; margin-top:0.6rem; text-align:right; color:#334155;">
+            * Integração contínua, rollback simbólico e métricas de performance
+        </div>
+    </div>
+    <footer>
+        FitFlow - Arquitetura em camadas | Princípios éticos: transparência, privacidade, consentimento | Ciclo de vida iterativo
+    </footer>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
